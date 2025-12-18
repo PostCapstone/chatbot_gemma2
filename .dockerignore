@@ -1,0 +1,5 @@
+venv/
+chroma_db_gemma/
+__pycache__/
+.git/
+.DS_Store

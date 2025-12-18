@@ -1,0 +1,14 @@
+streamlit
+pandas
+python-dotenv
+beautifulsoup4
+huggingface_hub
+langchain-chroma
+langchain-huggingface
+transformers
+torch
+accelerate
+langchain-text-splitters
+rank_bm25
+langchain-community
+sentence-transformers
